@@ -1,0 +1,21 @@
+# Example gateway configuration
+# Import with: mcp-gateway import-config examples/config.yaml
+
+mcpServers:
+  math:
+    command: python
+    args:
+      - examples/downstream_servers/math_server.py
+
+  weather:
+    command: python
+    args:
+      - examples/downstream_servers/weather_server.py
+
+  bing-search:
+    command: cmd
+    args:
+      - /c
+      - npx
+      - "-y"
+      - bing-cn-mcp
